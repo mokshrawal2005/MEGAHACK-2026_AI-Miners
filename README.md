@@ -1,0 +1,1 @@
+# MEGAHACK-2026_AI-Miners
